@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="390" viewBox="0 0 820 390" font-family="sans-serif" font-size="11">
+<rect width="820" height="390" fill="#ffffff"/>
+<text x="20" y="24" font-size="15" font-weight="bold">Rolling backtest: KSI crashes in each test year at the top 200</text>
+<text x="20" y="42" fill="#555555">Each ranking uses only the years before the test year. Higher is better.</text>
+<line x1="60" x2="660" y1="330.0" y2="330.0" stroke="#eeeeee"/><text x="54" y="334.0" text-anchor="end" fill="#555555">0</text>
+<line x1="60" x2="660" y1="265.0" y2="265.0" stroke="#eeeeee"/><text x="54" y="269.0" text-anchor="end" fill="#555555">5</text>
+<line x1="60" x2="660" y1="200.0" y2="200.0" stroke="#eeeeee"/><text x="54" y="204.0" text-anchor="end" fill="#555555">10</text>
+<line x1="60" x2="660" y1="135.0" y2="135.0" stroke="#eeeeee"/><text x="54" y="139.0" text-anchor="end" fill="#555555">15</text>
+<line x1="60" x2="660" y1="70.0" y2="70.0" stroke="#eeeeee"/><text x="54" y="74.0" text-anchor="end" fill="#555555">20</text>
+<text x="60.0" y="346" text-anchor="middle" fill="#555555">2015</text>
+<text x="120.0" y="346" text-anchor="middle" fill="#555555">2016</text>
+<text x="180.0" y="346" text-anchor="middle" fill="#555555">2017</text>
+<text x="240.0" y="346" text-anchor="middle" fill="#555555">2018</text>
+<text x="300.0" y="346" text-anchor="middle" fill="#555555">2019</text>
+<text x="360.0" y="346" text-anchor="middle" fill="#555555">2020</text>
+<text x="420.0" y="346" text-anchor="middle" fill="#555555">2021</text>
+<text x="480.0" y="346" text-anchor="middle" fill="#555555">2022</text>
+<text x="540.0" y="346" text-anchor="middle" fill="#555555">2023</text>
+<text x="600.0" y="346" text-anchor="middle" fill="#555555">2024</text>
+<text x="660.0" y="346" text-anchor="middle" fill="#555555">2025</text>
+<polyline points="60.0,277.3 120.0,298.6 180.0,287.8 240.0,277.4 300.0,308.8 360.0,283.9 420.0,315.1 480.0,287.9 540.0,281.9 600.0,287.6 660.0,284.6" fill="none" stroke="#d9822b" stroke-width="1.5"/>
+<rect x="680" y="70" width="12" height="4" fill="#d9822b"/><text x="696" y="76">raw_ksi</text>
+<polyline points="60.0,211.7 120.0,233.2 180.0,198.5 240.0,277.0 300.0,192.7 360.0,171.0 420.0,200.3 480.0,135.0 540.0,207.1 600.0,143.4 660.0,186.5" fill="none" stroke="#8c6bb1" stroke-width="1.5"/>
+<rect x="680" y="88" width="12" height="4" fill="#8c6bb1"/><text x="696" y="94">raw_injury</text>
+<polyline points="60.0,278.0 120.0,265.0 180.0,187.0 240.0,239.0 300.0,200.0 360.0,187.0 420.0,200.0 480.0,148.0 540.0,252.0 600.0,174.0 660.0,213.0" fill="none" stroke="#9a9a9a" stroke-width="1.5"/>
+<rect x="680" y="106" width="12" height="4" fill="#9a9a9a"/><text x="696" y="112">model</text>
+<polyline points="60.0,252.0 120.0,278.0 180.0,239.0 240.0,239.0 300.0,200.0 360.0,200.0 420.0,200.0 480.0,148.0 540.0,239.0 600.0,174.0 660.0,187.0" fill="none" stroke="#6f9be0" stroke-width="1.5"/>
+<rect x="680" y="124" width="12" height="4" fill="#6f9be0"/><text x="696" y="130">eb_single</text>
+<polyline points="60.0,278.0 120.0,278.0 180.0,239.0 240.0,239.0 300.0,200.0 360.0,187.0 420.0,200.0 480.0,148.0 540.0,226.0 600.0,161.0 660.0,187.0" fill="none" stroke="#1f4e99" stroke-width="2.4"/>
+<rect x="680" y="142" width="12" height="4" fill="#1f4e99"/><text x="696" y="148">eb</text>
+<polyline points="60.0,265.0 120.0,304.0 180.0,278.0 240.0,265.0 300.0,304.0 360.0,278.0 420.0,317.0 480.0,278.0 540.0,265.0 600.0,265.0 660.0,265.0" fill="none" stroke="#2e7d4f" stroke-width="1.5"/>
+<rect x="680" y="160" width="12" height="4" fill="#2e7d4f"/><text x="696" y="166">hsm_excess</text>
+<polyline points="60.0,239.0 120.0,252.0 180.0,187.0 240.0,239.0 300.0,187.0 360.0,187.0 420.0,200.0 480.0,161.0 540.0,226.0 600.0,187.0 660.0,200.0" fill="none" stroke="#b2182b" stroke-width="1.5"/>
+<rect x="680" y="178" width="12" height="4" fill="#b2182b"/><text x="696" y="184">two_part</text>
+<polyline points="60.0,321.0 120.0,321.9 180.0,321.7 240.0,320.8 300.0,320.7 360.0,320.2 420.0,319.6 480.0,320.2 540.0,320.4 600.0,320.8 660.0,321.5" fill="none" stroke="#cccccc" stroke-width="1.5" stroke-dasharray="4 3"/>
+<rect x="680" y="196" width="12" height="4" fill="#cccccc"/><text x="696" y="202">random</text>
+</svg>

@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+
+# Downloaded source data and generated outputs stay local.
+data/
+out/
+
+release-check/
+
+# Editors and OS
+.DS_Store
+.vscode/
+.idea/
+.env
+.env.*

@@ -1,0 +1,7 @@
+include LICENSE NOTICE.md README.md CHANGELOG.md
+recursive-include docs *.md *.svg
+recursive-include config *.toml
+recursive-include examples *.csv *.toml
+recursive-include scripts *.py
+recursive-include tools *.py
+recursive-include tests *.py

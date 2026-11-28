@@ -1,0 +1,63 @@
+# Chicago study configuration: the same method as config/nyc.toml on a
+# second city. Inputs are produced by scripts/download_chicago.py,
+# `blindspot prepare-chicago` and `blindspot intersections-chicago` into
+# data/chicago/.
+[inputs]
+collisions = "../data/chicago/collisions.csv"
+intersections = "../data/chicago/intersections.csv"
+context = "../data/chicago/injury_crashes.csv"
+
+[analysis]
+period = { start = "2022-01-01", end = "2025-12-31" }
+# Approximate extent of the city.
+bbox = [-87.95, 41.64, -87.52, 42.03]
+radius_m = 30
+ambiguity_margin_m = 5
+alpha = 0.05
+top_n = 20
+
+[sensitivity]
+radii_m = [15, 50]
+periods = [
+  { start = "2022-01-01", end = "2023-12-31" },
+  { start = "2024-01-01", end = "2025-12-31" },
+]
+
+[model]
+# Intersection attributes from intersections-chicago; the centerline has no
+# lanes, width or speed, so the model is coarser than NYC's.
+numeric = ["legs", "arterial", "collector", "oneway", "expressway"]
+injury_covariate = "log_other_injury_crashes"
+# Two-level injury terms as in config/nyc.toml; chosen on NYC
+# (docs/PROTOCOL.md), not tuned here.
+injury_smoothing = true
+neighbourhood_radius_m = 150
+
+[validation]
+splits = [
+  { train = { start = "2022-01-01", end = "2023-12-31" }, test = { start = "2024-01-01", end = "2025-12-31" } },
+  { train = { start = "2024-01-01", end = "2025-12-31" }, test = { start = "2022-01-01", end = "2023-12-31" } },
+  { train = { start = "2022-01-01", end = "2025-12-31" }, test = { start = "2026-01-01", end = "2026-06-30" } },
+]
+top_n = [50, 100, 200, 500, 1000]
+calibrate = [0, 1]
+
+[backtest]
+test_years = [2024, 2025]
+train_years = 2
+top_n = [50, 100, 200, 500, 1000]
+primary_n = 200
+
+[severity]
+# Rank intersections by KSI crashes above what their injury crashes would
+# produce at the expected share (blindspot.severity).
+enabled = true
+
+[uncertainty]
+draws = 1000
+pool = 2000
+seed = 1
+coefficients = true
+
+[report]
+credit = "Data: Chicago Department of Transportation crash records and street center lines, via the Chicago Data Portal. Not endorsed by the City of Chicago."

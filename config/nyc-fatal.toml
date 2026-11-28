@@ -1,0 +1,95 @@
+# NYC long backtest (docs/PROTOCOL.md). The outcome is fatal crashes from the
+# NYPD table (anyone killed), July 2012 on, because SIRTA's serious-injury
+# data start only in 2022. Same model and settings as config/nyc.toml.
+# Inputs are produced by `blindspot prepare-nyc-history` (fatal and injury
+# crashes) and `blindspot intersections-nyc`.
+[inputs]
+collisions = "../data/nyc/fatal_crashes.csv"
+intersections = "../data/nyc/intersections.csv"
+# Every NYPD crash with anyone killed or injured, 2012 on (prepare-nyc-history).
+context = "../data/nyc/injury_crashes_all.csv"
+# Street segments for KSI crashes away from intersections (intersections-nyc
+# --segments-out).
+segments = "../data/nyc/segments.csv"
+
+[analysis]
+period = { start = "2022-01-01", end = "2025-12-31" }
+# Approximate extent of the five boroughs.
+bbox = [-74.2591, 40.4774, -73.7004, 40.9176]
+radius_m = 30
+ambiguity_margin_m = 5
+alpha = 0.05
+top_n = 20
+
+[sensitivity]
+radii_m = [15, 50]
+periods = [
+  { start = "2022-01-01", end = "2023-12-31" },
+  { start = "2024-01-01", end = "2025-12-31" },
+]
+
+[model]
+# Intersection attributes from intersections-nyc; see docs/METHODS.md.
+numeric = [
+  "legs", "max_lanes", "sum_lanes", "log_width", "max_speed",
+  "oneway", "truck_route", "bike_lane", "highway",
+]
+categorical = ["borough"]
+# log(1 + other injury crashes at the intersection in the fitting period):
+# police-reported injury crashes, minus the KSI crashes counted there.
+injury_covariate = "log_other_injury_crashes"
+# Shrink each intersection's injury record toward similar intersections
+# (two-level empirical Bayes) and add injury crashes on neighbouring streets
+# (30 to 150 m). See docs/METHODS.md and docs/PROTOCOL.md.
+injury_smoothing = true
+neighbourhood_radius_m = 150
+
+[validation]
+# Fit on one two-year period, score the rankings on the other.
+splits = [
+  { train = { start = "2022-01-01", end = "2023-12-31" }, test = { start = "2024-01-01", end = "2025-12-31" } },
+  { train = { start = "2024-01-01", end = "2025-12-31" }, test = { start = "2022-01-01", end = "2023-12-31" } },
+  # Forward in time: the newest records (January-June 2026) may still be
+  # incomplete when downloaded.
+  { train = { start = "2022-01-01", end = "2025-12-31" }, test = { start = "2026-01-01", end = "2026-06-30" } },
+]
+top_n = [50, 100, 200, 500, 1000]
+# Splits whose observed-to-estimated ratios calibrate the ranking's numbers
+# (the two two-year splits; the forward test stays a test).
+calibrate = [0, 1]
+
+[backtest]
+# Rolling backtest (docs/PROTOCOL.md): train on the two years before each
+# test year. The NYPD history starts in July 2012.
+test_years = [2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025]
+train_years = 2
+top_n = [50, 100, 200, 500, 1000]
+primary_n = 200
+
+[severity]
+# Rank intersections by KSI crashes above what their injury crashes would
+# produce at the expected share (blindspot.severity).
+enabled = true
+
+[uncertainty]
+# Posterior draws used for each intersection's chance of being in the top N
+# and its rank interval; the pool is the highest-ranked intersections.
+draws = 1000
+pool = 2000
+seed = 1
+# Also sample the model's coefficients and dispersion in each draw.
+coefficients = true
+
+[road_users]
+# Separate rankings for crashes in which a pedestrian, a cyclist or a
+# motorist was hurt (from the NYPD casualty counts).
+groups = ["pedestrian", "cyclist", "motorist"]
+
+[segments]
+# KSI crashes with no intersection within radius_m, ranked by street segment.
+numeric = ["lanes", "log_width", "speed", "oneway", "truck_route", "bike_lane", "highway"]
+categorical = ["borough"]
+offset = "log_length_km"
+
+[report]
+credit = "Data: NYC DOT SIRTA, NYPD Motor Vehicle Collisions and NYC Street Centerline, via NYC Open Data. Not endorsed by the City of New York."

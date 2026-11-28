@@ -1,0 +1,8 @@
+intersection_id,latitude,longitude,label
+I1,40.7500000,-73.9900000,A St & 1st Ave
+I2,40.7500000,-73.9875000,A St & 2nd Ave
+I3,40.7520000,-73.9900000,B St & 1st Ave
+I4,40.7520000,-73.9875000,B St & 2nd Ave
+I5,40.7540000,-73.9900000,C St & 1st Ave
+I6,40.7540000,-73.9875000,C St & 2nd Ave (west node)
+I7,40.7540000,-73.9873200,C St & 2nd Ave (east node)

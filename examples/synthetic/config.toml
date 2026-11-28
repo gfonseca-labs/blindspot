@@ -1,0 +1,28 @@
+# Invented records for a deterministic end-to-end check. Not real crashes.
+[inputs]
+collisions = "collisions.csv"
+intersections = "intersections.csv"
+
+[analysis]
+period = { start = "2022-01-01", end = "2025-12-31" }
+bbox = [-74.0, 40.74, -73.98, 40.76]
+radius_m = 30
+ambiguity_margin_m = 5
+alpha = 0.05
+top_n = 3
+
+[sensitivity]
+radii_m = [10, 50]
+periods = [
+  { start = "2022-01-01", end = "2023-12-31" },
+  { start = "2024-01-01", end = "2025-12-31" },
+]
+
+[validation]
+splits = [
+  { train = { start = "2022-01-01", end = "2023-12-31" }, test = { start = "2024-01-01", end = "2025-12-31" } },
+]
+top_n = [1, 3]
+
+[report]
+credit = "Synthetic data: invented records, no real crashes or locations."

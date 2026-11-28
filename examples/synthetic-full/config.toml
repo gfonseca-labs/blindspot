@@ -1,0 +1,53 @@
+# Invented records exercising every feature. Regenerate with make.py.
+[inputs]
+collisions = "collisions.csv"
+intersections = "intersections.csv"
+context = "injury_crashes.csv"
+segments = "segments.csv"
+
+[analysis]
+period = { start = "2022-01-01", end = "2025-12-31" }
+bbox = [-74.001, 40.699, -73.992, 40.706]
+radius_m = 20
+ambiguity_margin_m = 3
+alpha = 0.05
+top_n = 5
+
+[model]
+numeric = ["legs", "arterial"]
+injury_covariate = "log_other_injury_crashes"
+injury_smoothing = true
+neighbourhood_radius_m = 150
+
+[validation]
+splits = [
+  { train = { start = "2022-01-01", end = "2023-12-31" }, test = { start = "2024-01-01", end = "2025-12-31" } },
+  { train = { start = "2024-01-01", end = "2025-12-31" }, test = { start = "2022-01-01", end = "2023-12-31" } },
+]
+top_n = [5, 10, 20]
+calibrate = [0, 1]
+
+[backtest]
+test_years = [2024, 2025]
+train_years = 2
+top_n = [5, 10]
+primary_n = 5
+
+[severity]
+enabled = true
+
+[uncertainty]
+draws = 200
+pool = 36
+seed = 3
+coefficients = true
+
+[road_users]
+groups = ["pedestrian", "motorist"]
+
+[segments]
+numeric = ["arterial"]
+offset = "log_length_km"
+
+[report]
+credit = "Synthetic data: invented records, no real crashes or locations."

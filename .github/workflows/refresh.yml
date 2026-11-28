@@ -1,0 +1,48 @@
+name: Monthly refresh
+
+# Downloads current NYC data, reruns the analysis, builds the static site and
+# keeps everything as a workflow artifact for 30 days. It does not publish or
+# deploy anything: publishing the site is a separate, manual decision.
+
+on:
+  schedule:
+    - cron: "17 6 3 * *"  # 06:17 UTC on the 3rd of each month
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
+        with:
+          python-version: "3.13"
+      - run: python -m pip install -e .
+      - name: Download NYC data
+        run: python scripts/download_nyc.py data/nyc sirta cscl nypd
+      - name: Prepare
+        run: |
+          blindspot prepare-nyc data/nyc/sirta.csv --nypd data/nyc/nypd.csv \
+            --out data/nyc/collisions.csv --context-out data/nyc/injury_crashes.csv
+          blindspot intersections-nyc data/nyc/cscl.json \
+            --bbox -74.2591 40.4774 -73.7004 40.9176 \
+            --out data/nyc/intersections.csv --segments-out data/nyc/segments.csv
+      - name: Run
+        run: blindspot run config/nyc.toml --out out/nyc
+      - name: Build site
+        run: |
+          blindspot site out/nyc --site out/site --title "Blindspot: New York City"
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: blindspot-nyc-${{ github.run_id }}
+          path: |
+            data/nyc/manifest.json
+            out/nyc
+            out/site
+          retention-days: 30

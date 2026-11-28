@@ -1,0 +1,65 @@
+# San Francisco: a held-out city (docs/PROTOCOL.md). Settings are the NYC
+# values; nothing here was tuned on San Francisco results. Inputs are
+# produced by scripts/download_sf.py, `blindspot prepare-sf` and
+# `blindspot intersections-sf` into data/sf/.
+[inputs]
+collisions = "../data/sf/collisions.csv"
+intersections = "../data/sf/intersections.csv"
+context = "../data/sf/injury_crashes.csv"
+
+[analysis]
+period = { start = "2022-01-01", end = "2025-12-31" }
+bbox = [-122.52, 37.70, -122.35, 37.84]
+radius_m = 30
+ambiguity_margin_m = 5
+alpha = 0.05
+top_n = 20
+
+[sensitivity]
+radii_m = [15, 50]
+periods = [
+  { start = "2022-01-01", end = "2023-12-31" },
+  { start = "2024-01-01", end = "2025-12-31" },
+]
+
+[model]
+# Street classes from the SF street network (see blindspot.sf).
+numeric = ["legs", "major", "arterial", "collector", "oneway", "freeway"]
+injury_covariate = "log_other_injury_crashes"
+injury_smoothing = true
+neighbourhood_radius_m = 150
+
+[validation]
+splits = [
+  { train = { start = "2022-01-01", end = "2023-12-31" }, test = { start = "2024-01-01", end = "2025-12-31" } },
+  { train = { start = "2024-01-01", end = "2025-12-31" }, test = { start = "2022-01-01", end = "2023-12-31" } },
+  { train = { start = "2022-01-01", end = "2025-12-31" }, test = { start = "2026-01-01", end = "2026-06-30" } },
+]
+# Capped at about a tenth of the 7,023 intersections (docs/PROTOCOL.md).
+top_n = [50, 100, 200, 500]
+calibrate = [0, 1]
+
+[backtest]
+# KSI data from 2005: train on two years, test 2007 to 2025.
+test_years = [2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025]
+train_years = 2
+top_n = [50, 100, 200, 500]
+primary_n = 200
+
+[severity]
+# Rank intersections by KSI crashes above what their injury crashes would
+# produce at the expected share (blindspot.severity).
+enabled = true
+
+[uncertainty]
+draws = 1000
+pool = 2000
+seed = 1
+coefficients = true
+
+[road_users]
+# From the crash type ("motor vehicle involved with"), not who was hurt.
+groups = ["pedestrian", "cyclist", "motorist"]
+
+[report]
+credit = "Data: San Francisco Police Department and SFMTA injury crashes and DPW street network, via DataSF. Not endorsed by the City and County of San Francisco."

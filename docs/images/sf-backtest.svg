@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="390" viewBox="0 0 820 390" font-family="sans-serif" font-size="11">
+<rect width="820" height="390" fill="#ffffff"/>
+<text x="20" y="24" font-size="15" font-weight="bold">Rolling backtest: KSI crashes in each test year at the top 200</text>
+<text x="20" y="42" fill="#555555">Each ranking uses only the years before the test year. Higher is better.</text>
+<line x1="60" x2="660" y1="330.0" y2="330.0" stroke="#eeeeee"/><text x="54" y="334.0" text-anchor="end" fill="#555555">0</text>
+<line x1="60" x2="660" y1="265.0" y2="265.0" stroke="#eeeeee"/><text x="54" y="269.0" text-anchor="end" fill="#555555">25</text>
+<line x1="60" x2="660" y1="200.0" y2="200.0" stroke="#eeeeee"/><text x="54" y="204.0" text-anchor="end" fill="#555555">50</text>
+<line x1="60" x2="660" y1="135.0" y2="135.0" stroke="#eeeeee"/><text x="54" y="139.0" text-anchor="end" fill="#555555">75</text>
+<line x1="60" x2="660" y1="70.0" y2="70.0" stroke="#eeeeee"/><text x="54" y="74.0" text-anchor="end" fill="#555555">100</text>
+<text x="60.0" y="346" text-anchor="middle" fill="#555555">2007</text>
+<text x="93.3" y="346" text-anchor="middle" fill="#555555">2008</text>
+<text x="126.7" y="346" text-anchor="middle" fill="#555555">2009</text>
+<text x="160.0" y="346" text-anchor="middle" fill="#555555">2010</text>
+<text x="193.3" y="346" text-anchor="middle" fill="#555555">2011</text>
+<text x="226.7" y="346" text-anchor="middle" fill="#555555">2012</text>
+<text x="260.0" y="346" text-anchor="middle" fill="#555555">2013</text>
+<text x="293.3" y="346" text-anchor="middle" fill="#555555">2014</text>
+<text x="326.7" y="346" text-anchor="middle" fill="#555555">2015</text>
+<text x="360.0" y="346" text-anchor="middle" fill="#555555">2016</text>
+<text x="393.3" y="346" text-anchor="middle" fill="#555555">2017</text>
+<text x="426.7" y="346" text-anchor="middle" fill="#555555">2018</text>
+<text x="460.0" y="346" text-anchor="middle" fill="#555555">2019</text>
+<text x="493.3" y="346" text-anchor="middle" fill="#555555">2020</text>
+<text x="526.7" y="346" text-anchor="middle" fill="#555555">2021</text>
+<text x="560.0" y="346" text-anchor="middle" fill="#555555">2022</text>
+<text x="593.3" y="346" text-anchor="middle" fill="#555555">2023</text>
+<text x="626.7" y="346" text-anchor="middle" fill="#555555">2024</text>
+<text x="660.0" y="346" text-anchor="middle" fill="#555555">2025</text>
+<polyline points="60.0,243.8 93.3,265.7 126.7,286.9 160.0,277.5 193.3,283.9 226.7,267.4 260.0,262.1 293.3,261.2 326.7,271.3 360.0,251.5 393.3,279.9 426.7,257.0 460.0,259.7 493.3,264.3 526.7,263.2 560.0,254.1 593.3,264.3 626.7,224.7 660.0,249.3" fill="none" stroke="#d9822b" stroke-width="1.5"/>
+<rect x="680" y="70" width="12" height="4" fill="#d9822b"/><text x="696" y="76">raw_ksi</text>
+<polyline points="60.0,237.9 93.3,233.6 126.7,227.8 160.0,235.0 193.3,243.6 226.7,230.9 260.0,204.2 293.3,198.2 326.7,225.0 360.0,196.9 393.3,221.5 426.7,193.8 460.0,176.0 493.3,218.8 526.7,215.2 560.0,196.3 593.3,190.9 626.7,148.6 660.0,221.7" fill="none" stroke="#8c6bb1" stroke-width="1.5"/>
+<rect x="680" y="88" width="12" height="4" fill="#8c6bb1"/><text x="696" y="94">raw_injury</text>
+<polyline points="60.0,231.2 93.3,218.2 126.7,241.6 160.0,239.0 193.3,241.6 226.7,239.0 260.0,223.4 293.3,187.0 326.7,231.2 360.0,207.8 393.3,231.2 426.7,194.8 460.0,179.2 493.3,202.6 526.7,215.6 560.0,187.0 593.3,207.8 626.7,148.0 660.0,215.6" fill="none" stroke="#9a9a9a" stroke-width="1.5"/>
+<rect x="680" y="106" width="12" height="4" fill="#9a9a9a"/><text x="696" y="112">model</text>
+<polyline points="60.0,220.8 93.3,223.4 126.7,228.6 160.0,244.2 193.3,239.0 226.7,226.0 260.0,224.7 293.3,192.2 326.7,239.0 360.0,200.0 393.3,218.2 426.7,192.2 460.0,187.0 493.3,215.6 526.7,215.6 560.0,204.2 593.3,213.0 626.7,140.2 660.0,215.6" fill="none" stroke="#6f9be0" stroke-width="1.5"/>
+<rect x="680" y="124" width="12" height="4" fill="#6f9be0"/><text x="696" y="130">eb_single</text>
+<polyline points="60.0,226.0 93.3,215.6 126.7,231.2 160.0,233.8 193.3,241.6 226.7,228.6 260.0,220.8 293.3,187.0 326.7,236.4 360.0,210.4 393.3,233.8 426.7,181.8 460.0,192.2 493.3,197.4 526.7,218.2 560.0,194.8 593.3,202.6 626.7,148.0 660.0,210.4" fill="none" stroke="#1f4e99" stroke-width="2.4"/>
+<rect x="680" y="142" width="12" height="4" fill="#1f4e99"/><text x="696" y="148">eb</text>
+<polyline points="60.0,223.4 93.3,244.2 126.7,270.2 160.0,265.0 193.3,267.6 226.7,249.4 260.0,244.2 293.3,244.2 326.7,262.4 360.0,233.8 393.3,267.6 426.7,228.6 460.0,249.4 493.3,236.4 526.7,252.0 560.0,226.0 593.3,246.8 626.7,205.2 660.0,239.0" fill="none" stroke="#2e7d4f" stroke-width="1.5"/>
+<rect x="680" y="160" width="12" height="4" fill="#2e7d4f"/><text x="696" y="166">hsm_excess</text>
+<polyline points="60.0,228.6 93.3,228.6 126.7,226.0 160.0,239.0 193.3,246.8 226.7,236.4 260.0,215.6 293.3,197.4 326.7,239.0 360.0,197.4 393.3,220.8 426.7,200.0 460.0,194.8 493.3,218.2 526.7,210.4 560.0,194.8 593.3,200.0 626.7,148.0 660.0,210.4" fill="none" stroke="#b2182b" stroke-width="1.5"/>
+<rect x="680" y="178" width="12" height="4" fill="#b2182b"/><text x="696" y="184">two_part</text>
+<polyline points="60.0,316.1 93.3,317.5 126.7,317.0 160.0,318.2 193.3,317.8 226.7,317.2 260.0,317.3 293.3,316.5 326.7,316.3 360.0,313.0 393.3,314.1 426.7,313.4 460.0,311.1 493.3,315.6 526.7,313.2 560.0,312.5 593.3,315.2 626.7,312.2 660.0,314.7" fill="none" stroke="#cccccc" stroke-width="1.5" stroke-dasharray="4 3"/>
+<rect x="680" y="196" width="12" height="4" fill="#cccccc"/><text x="696" y="202">random</text>
+</svg>

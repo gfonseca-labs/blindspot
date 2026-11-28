@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="570" viewBox="0 0 880 570" font-family="sans-serif" font-size="11">
+<rect width="880" height="570" fill="#ffffff"/>
+<text x="20" y="24" font-size="15" font-weight="bold">How settled is the top 20?</text>
+<text x="20" y="42" fill="#555555">1,000 simulations including uncertainty in the model's coefficients. Dashed line: the top-20 cut.</text>
+<line x1="360.0" x2="360.0" y1="64" y2="510" stroke="#eeeeee"/><text x="360.0" y="60" text-anchor="middle" fill="#555555">1</text>
+<line x1="401.0" x2="401.0" y1="64" y2="510" stroke="#eeeeee"/><text x="401.0" y="60" text-anchor="middle" fill="#555555">2</text>
+<line x1="455.3" x2="455.3" y1="64" y2="510" stroke="#eeeeee"/><text x="455.3" y="60" text-anchor="middle" fill="#555555">5</text>
+<line x1="496.3" x2="496.3" y1="64" y2="510" stroke="#eeeeee"/><text x="496.3" y="60" text-anchor="middle" fill="#555555">10</text>
+<line x1="537.4" x2="537.4" y1="64" y2="510" stroke="#eeeeee"/><text x="537.4" y="60" text-anchor="middle" fill="#555555">20</text>
+<line x1="591.6" x2="591.6" y1="64" y2="510" stroke="#eeeeee"/><text x="591.6" y="60" text-anchor="middle" fill="#555555">50</text>
+<line x1="632.6" x2="632.6" y1="64" y2="510" stroke="#eeeeee"/><text x="632.6" y="60" text-anchor="middle" fill="#555555">100</text>
+<line x1="673.7" x2="673.7" y1="64" y2="510" stroke="#eeeeee"/><text x="673.7" y="60" text-anchor="middle" fill="#555555">200</text>
+<line x1="727.9" x2="727.9" y1="64" y2="510" stroke="#eeeeee"/><text x="727.9" y="60" text-anchor="middle" fill="#555555">500</text>
+<line x1="769.0" x2="769.0" y1="64" y2="510" stroke="#eeeeee"/><text x="769.0" y="60" text-anchor="middle" fill="#555555">1000</text>
+<line x1="810.0" x2="810.0" y1="64" y2="510" stroke="#eeeeee"/><text x="810.0" y="60" text-anchor="middle" fill="#555555">2000</text>
+<line x1="538.8" x2="538.8" y1="64" y2="510" stroke="#333333" stroke-dasharray="4 3"/>
+<text x="340" y="85.0" text-anchor="end">1. BRUCKNER BLVD &amp; HUNTS POINT AVE</text>
+<line x1="360.0" x2="600.4" y1="81.0" y2="81.0" stroke="#1f4e99" stroke-width="5" stroke-opacity="0.35" stroke-linecap="round"/>
+<circle cx="360.0" cy="81.0" r="3.5" fill="#1f4e99"/><text x="860" y="85.0" text-anchor="end">81%</text>
+<text x="340" y="107.0" text-anchor="end">2. BUSHWICK AVE &amp; JACKIE ROBINSON PARKWAY EXIT…</text>
+<line x1="360.0" x2="610.7" y1="103.0" y2="103.0" stroke="#1f4e99" stroke-width="5" stroke-opacity="0.35" stroke-linecap="round"/>
+<circle cx="401.0" cy="103.0" r="3.5" fill="#1f4e99"/><text x="860" y="107.0" text-anchor="end">75%</text>
+<text x="340" y="129.0" text-anchor="end">3. E FORDHAM RD &amp; JEROME AVE &amp; W FORDHAM RD</text>
+<line x1="360.0" x2="637.2" y1="125.0" y2="125.0" stroke="#1f4e99" stroke-width="5" stroke-opacity="0.35" stroke-linecap="round"/>
+<circle cx="425.0" cy="125.0" r="3.5" fill="#1f4e99"/><text x="860" y="129.0" text-anchor="end">62%</text>
+<text x="340" y="151.0" text-anchor="end">4. BRUCKNER BLVD &amp; BRUCKNER EXPY WB ET 48 &amp; LE…</text>
+<line x1="360.0" x2="653.8" y1="147.0" y2="147.0" stroke="#1f4e99" stroke-width="5" stroke-opacity="0.35" stroke-linecap="round"/>
+<circle cx="442.1" cy="147.0" r="3.5" fill="#1f4e99"/><text x="860" y="151.0" text-anchor="end">58%</text>
+<text x="340" y="173.0" text-anchor="end">5. BRUCKNER BLVD &amp; E 138 ST</text>
+<line x1="360.0" x2="647.7" y1="169.0" y2="169.0" stroke="#1f4e99" stroke-width="5" stroke-opacity="0.35" stroke-linecap="round"/>
+<circle cx="455.3" cy="169.0" r="3.5" fill="#1f4e99"/><text x="860" y="173.0" text-anchor="end">56%</text>
+<text x="340" y="195.0" text-anchor="end">6. AVE OF THE AMERICAS &amp; W 42 ST</text>
+<line x1="401.0" x2="632.6" y1="191.0" y2="191.0" stroke="#1f4e99" stroke-width="5" stroke-opacity="0.35" stroke-linecap="round"/>
+<circle cx="466.1" cy="191.0" r="3.5" fill="#1f4e99"/><text x="860" y="195.0" text-anchor="end">53%</text>
+<text x="340" y="217.0" text-anchor="end">7. BUFFALO AVE &amp; EASTERN PKWY</text>
+<line x1="360.0" x2="655.5" y1="213.0" y2="213.0" stroke="#1f4e99" stroke-width="5" stroke-opacity="0.35" stroke-linecap="round"/>
+<circle cx="475.2" cy="213.0" r="3.5" fill="#1f4e99"/><text x="860" y="217.0" text-anchor="end">52%</text>
+<text x="340" y="239.0" text-anchor="end">8. E 149 ST &amp; GRAND CONC</text>
+<line x1="401.0" x2="655.5" y1="235.0" y2="235.0" stroke="#1f4e99" stroke-width="5" stroke-opacity="0.35" stroke-linecap="round"/>
+<circle cx="483.1" cy="235.0" r="3.5" fill="#1f4e99"/><text x="860" y="239.0" text-anchor="end">50%</text>
+<text x="340" y="261.0" text-anchor="end">9. 8 AVE &amp; W 42 ST</text>
+<line x1="401.0" x2="664.7" y1="257.0" y2="257.0" stroke="#1f4e99" stroke-width="5" stroke-opacity="0.35" stroke-linecap="round"/>
+<circle cx="490.1" cy="257.0" r="3.5" fill="#1f4e99"/><text x="860" y="261.0" text-anchor="end">45%</text>
+<text x="340" y="283.0" text-anchor="end">10. E 161 ST &amp; MELROSE AVE</text>
+<line x1="401.0" x2="663.4" y1="279.0" y2="279.0" stroke="#1f4e99" stroke-width="5" stroke-opacity="0.35" stroke-linecap="round"/>
+<circle cx="496.3" cy="279.0" r="3.5" fill="#1f4e99"/><text x="860" y="283.0" text-anchor="end">42%</text>
+<text x="340" y="305.0" text-anchor="end">11. 3 AVE &amp; E 149 ST &amp; MELROSE AVE</text>
+<line x1="401.0" x2="669.7" y1="301.0" y2="301.0" stroke="#1f4e99" stroke-width="5" stroke-opacity="0.35" stroke-linecap="round"/>
+<circle cx="502.0" cy="301.0" r="3.5" fill="#1f4e99"/><text x="860" y="305.0" text-anchor="end">41%</text>
+<text x="340" y="327.0" text-anchor="end">12. E TREMONT AVE &amp; WEBSTER AVE</text>
+<line x1="425.0" x2="661.6" y1="323.0" y2="323.0" stroke="#1f4e99" stroke-width="5" stroke-opacity="0.35" stroke-linecap="round"/>
+<circle cx="507.1" cy="323.0" r="3.5" fill="#1f4e99"/><text x="860" y="327.0" text-anchor="end">40%</text>
+<text x="340" y="349.0" text-anchor="end">13. AMSTERDAM AVE &amp; W 181 ST &amp; WASHINGTON BRG</text>
+<line x1="425.0" x2="678.8" y1="345.0" y2="345.0" stroke="#1f4e99" stroke-width="5" stroke-opacity="0.35" stroke-linecap="round"/>
+<circle cx="511.9" cy="345.0" r="3.5" fill="#1f4e99"/><text x="860" y="349.0" text-anchor="end">38%</text>
+<text x="340" y="371.0" text-anchor="end">14. CLINTON ST &amp; DELANCEY ST &amp; WILLIAMSBURG BRG</text>
+<line x1="425.0" x2="672.5" y1="367.0" y2="367.0" stroke="#1f4e99" stroke-width="5" stroke-opacity="0.35" stroke-linecap="round"/>
+<circle cx="516.2" cy="367.0" r="3.5" fill="#1f4e99"/><text x="860" y="371.0" text-anchor="end">34%</text>
+<text x="340" y="393.0" text-anchor="end">15. ASHFORD ST &amp; LINDEN BLVD</text>
+<line x1="425.0" x2="675.7" y1="389.0" y2="389.0" stroke="#1f4e99" stroke-width="5" stroke-opacity="0.35" stroke-linecap="round"/>
+<circle cx="520.3" cy="389.0" r="3.5" fill="#1f4e99"/><text x="860" y="393.0" text-anchor="end">34%</text>
+<text x="340" y="415.0" text-anchor="end">16. ATLANTIC AVE &amp; PENNSYLVANIA AVE</text>
+<line x1="425.0" x2="697.7" y1="411.0" y2="411.0" stroke="#1f4e99" stroke-width="5" stroke-opacity="0.35" stroke-linecap="round"/>
+<circle cx="524.1" cy="411.0" r="3.5" fill="#1f4e99"/><text x="860" y="415.0" text-anchor="end">35%</text>
+<text x="340" y="437.0" text-anchor="end">17. LINDEN BLVD &amp; PENNSYLVANIA AVE</text>
+<line x1="425.0" x2="681.4" y1="433.0" y2="433.0" stroke="#1f4e99" stroke-width="5" stroke-opacity="0.35" stroke-linecap="round"/>
+<circle cx="527.7" cy="433.0" r="3.5" fill="#1f4e99"/><text x="860" y="437.0" text-anchor="end">33%</text>
+<text x="340" y="459.0" text-anchor="end">18. UNIVERSITY AVE &amp; W 179 ST &amp; W BURNSIDE AVE</text>
+<line x1="425.0" x2="686.9" y1="455.0" y2="455.0" stroke="#1f4e99" stroke-width="5" stroke-opacity="0.35" stroke-linecap="round"/>
+<circle cx="531.1" cy="455.0" r="3.5" fill="#1f4e99"/><text x="860" y="459.0" text-anchor="end">33%</text>
+<text x="340" y="481.0" text-anchor="end">19. E FORDHAM RD &amp; WEBSTER AVE</text>
+<line x1="425.0" x2="697.5" y1="477.0" y2="477.0" stroke="#1f4e99" stroke-width="5" stroke-opacity="0.35" stroke-linecap="round"/>
+<circle cx="534.3" cy="477.0" r="3.5" fill="#1f4e99"/><text x="860" y="481.0" text-anchor="end">32%</text>
+<text x="340" y="503.0" text-anchor="end">20. E 183 ST &amp; GRAND CONC</text>
+<line x1="455.3" x2="672.8" y1="499.0" y2="499.0" stroke="#1f4e99" stroke-width="5" stroke-opacity="0.35" stroke-linecap="round"/>
+<circle cx="537.4" cy="499.0" r="3.5" fill="#1f4e99"/><text x="860" y="503.0" text-anchor="end">29%</text>
+<text x="860" y="46" text-anchor="end" font-weight="bold">in top 20</text><text x="585.0" y="550" text-anchor="middle" fill="#555555">simulated rank (log scale); bar = 5th–95th percentile, dot = rank by estimate</text>
+</svg>

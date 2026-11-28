@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="370" viewBox="0 0 940 370" font-family="sans-serif" font-size="11">
+<rect width="940" height="370" fill="#ffffff"/>
+<text x="20" y="24" font-size="15" font-weight="bold">Out-of-sample check: KSI crashes in the test period at each ranking's top N</text>
+<text x="20" y="42" fill="#555555">Higher is better. Each ranking uses only the training period; ties at the cut are averaged.</text>
+<text x="60" y="80" font-weight="bold">Fitted 2022–2023, tested 2024-01-01 to 2025-12-31</text>
+<line x1="60" x2="290" y1="280.0" y2="280.0" stroke="#eeeeee"/><text x="54" y="284.0" text-anchor="end" fill="#555555">0</text>
+<line x1="60" x2="290" y1="235.0" y2="235.0" stroke="#eeeeee"/><text x="54" y="239.0" text-anchor="end" fill="#555555">250</text>
+<line x1="60" x2="290" y1="190.0" y2="190.0" stroke="#eeeeee"/><text x="54" y="194.0" text-anchor="end" fill="#555555">500</text>
+<line x1="60" x2="290" y1="145.0" y2="145.0" stroke="#eeeeee"/><text x="54" y="149.0" text-anchor="end" fill="#555555">750</text>
+<line x1="60" x2="290" y1="100.0" y2="100.0" stroke="#eeeeee"/><text x="54" y="104.0" text-anchor="end" fill="#555555">1000</text>
+<text x="60.0" y="296" text-anchor="middle" fill="#555555">50</text>
+<text x="117.5" y="296" text-anchor="middle" fill="#555555">100</text>
+<text x="175.0" y="296" text-anchor="middle" fill="#555555">200</text>
+<text x="232.5" y="296" text-anchor="middle" fill="#555555">500</text>
+<text x="290.0" y="296" text-anchor="middle" fill="#555555">1,000</text>
+<text x="175.0" y="312" text-anchor="middle" fill="#555555">top N intersections</text>
+<polyline points="60.0,265.2 117.5,253.2 175.0,234.5 232.5,190.1 290.0,145.0" fill="none" stroke="#1f4e99" stroke-width="2.4"/>
+<circle cx="60.0" cy="265.2" r="2.6" fill="#1f4e99"><title>estimate, top 50: 82.0</title></circle>
+<circle cx="117.5" cy="253.2" r="2.6" fill="#1f4e99"><title>estimate, top 100: 149.0</title></circle>
+<circle cx="175.0" cy="234.5" r="2.6" fill="#1f4e99"><title>estimate, top 200: 253.0</title></circle>
+<circle cx="232.5" cy="190.1" r="2.6" fill="#1f4e99"><title>estimate, top 500: 499.3</title></circle>
+<circle cx="290.0" cy="145.0" r="2.6" fill="#1f4e99"><title>estimate, top 1000: 750.0</title></circle>
+<polyline points="60.0,267.1 117.5,257.8 175.0,245.7 232.5,217.1 290.0,190.9" fill="none" stroke="#d9822b" stroke-width="1.6"/>
+<circle cx="60.0" cy="267.1" r="2.6" fill="#d9822b"><title>raw count, top 50: 71.7</title></circle>
+<circle cx="117.5" cy="257.8" r="2.6" fill="#d9822b"><title>raw count, top 100: 123.4</title></circle>
+<circle cx="175.0" cy="245.7" r="2.6" fill="#d9822b"><title>raw count, top 200: 190.4</title></circle>
+<circle cx="232.5" cy="217.1" r="2.6" fill="#d9822b"><title>raw count, top 500: 349.6</title></circle>
+<circle cx="290.0" cy="190.9" r="2.6" fill="#d9822b"><title>raw count, top 1000: 495.2</title></circle>
+<polyline points="60.0,265.1 117.5,252.6 175.0,233.9 232.5,193.8 290.0,147.3" fill="none" stroke="#9a9a9a" stroke-width="1.6"/>
+<circle cx="60.0" cy="265.1" r="2.6" fill="#9a9a9a"><title>model alone, top 50: 83.0</title></circle>
+<circle cx="117.5" cy="252.6" r="2.6" fill="#9a9a9a"><title>model alone, top 100: 152.0</title></circle>
+<circle cx="175.0" cy="233.9" r="2.6" fill="#9a9a9a"><title>model alone, top 200: 256.0</title></circle>
+<circle cx="232.5" cy="193.8" r="2.6" fill="#9a9a9a"><title>model alone, top 500: 478.7</title></circle>
+<circle cx="290.0" cy="147.3" r="2.6" fill="#9a9a9a"><title>model alone, top 1000: 737.0</title></circle>
+<polyline points="60.0,279.2 117.5,278.3 175.0,276.7 232.5,271.7 290.0,263.4" fill="none" stroke="#cccccc" stroke-width="1.6" stroke-dasharray="4 3"/>
+<circle cx="60.0" cy="279.2" r="2.6" fill="#cccccc"><title>random, top 50: 4.6</title></circle>
+<circle cx="117.5" cy="278.3" r="2.6" fill="#cccccc"><title>random, top 100: 9.2</title></circle>
+<circle cx="175.0" cy="276.7" r="2.6" fill="#cccccc"><title>random, top 200: 18.4</title></circle>
+<circle cx="232.5" cy="271.7" r="2.6" fill="#cccccc"><title>random, top 500: 46.0</title></circle>
+<circle cx="290.0" cy="263.4" r="2.6" fill="#cccccc"><title>random, top 1000: 92.0</title></circle>
+<text x="360" y="80" font-weight="bold">Fitted 2024–2025, tested 2022-01-01 to 2023-12-31</text>
+<line x1="360" x2="590" y1="280.0" y2="280.0" stroke="#eeeeee"/><text x="354" y="284.0" text-anchor="end" fill="#555555">0</text>
+<line x1="360" x2="590" y1="235.0" y2="235.0" stroke="#eeeeee"/><text x="354" y="239.0" text-anchor="end" fill="#555555">250</text>
+<line x1="360" x2="590" y1="190.0" y2="190.0" stroke="#eeeeee"/><text x="354" y="194.0" text-anchor="end" fill="#555555">500</text>
+<line x1="360" x2="590" y1="145.0" y2="145.0" stroke="#eeeeee"/><text x="354" y="149.0" text-anchor="end" fill="#555555">750</text>
+<line x1="360" x2="590" y1="100.0" y2="100.0" stroke="#eeeeee"/><text x="354" y="104.0" text-anchor="end" fill="#555555">1000</text>
+<text x="360.0" y="296" text-anchor="middle" fill="#555555">50</text>
+<text x="417.5" y="296" text-anchor="middle" fill="#555555">100</text>
+<text x="475.0" y="296" text-anchor="middle" fill="#555555">200</text>
+<text x="532.5" y="296" text-anchor="middle" fill="#555555">500</text>
+<text x="590.0" y="296" text-anchor="middle" fill="#555555">1,000</text>
+<text x="475.0" y="312" text-anchor="middle" fill="#555555">top N intersections</text>
+<polyline points="360.0,258.2 417.5,244.0 475.0,219.2 532.5,168.8 590.0,108.3" fill="none" stroke="#1f4e99" stroke-width="2.4"/>
+<circle cx="360.0" cy="258.2" r="2.6" fill="#1f4e99"><title>estimate, top 50: 121.0</title></circle>
+<circle cx="417.5" cy="244.0" r="2.6" fill="#1f4e99"><title>estimate, top 100: 200.0</title></circle>
+<circle cx="475.0" cy="219.2" r="2.6" fill="#1f4e99"><title>estimate, top 200: 338.0</title></circle>
+<circle cx="532.5" cy="168.8" r="2.6" fill="#1f4e99"><title>estimate, top 500: 618.0</title></circle>
+<circle cx="590.0" cy="108.3" r="2.6" fill="#1f4e99"><title>estimate, top 1000: 954.0</title></circle>
+<polyline points="360.0,266.1 417.5,255.9 475.0,240.7 532.5,210.1 590.0,174.4" fill="none" stroke="#d9822b" stroke-width="1.6"/>
+<circle cx="360.0" cy="266.1" r="2.6" fill="#d9822b"><title>raw count, top 50: 77.3</title></circle>
+<circle cx="417.5" cy="255.9" r="2.6" fill="#d9822b"><title>raw count, top 100: 134.0</title></circle>
+<circle cx="475.0" cy="240.7" r="2.6" fill="#d9822b"><title>raw count, top 200: 218.5</title></circle>
+<circle cx="532.5" cy="210.1" r="2.6" fill="#d9822b"><title>raw count, top 500: 388.2</title></circle>
+<circle cx="590.0" cy="174.4" r="2.6" fill="#d9822b"><title>raw count, top 1000: 586.6</title></circle>
+<polyline points="360.0,259.7 417.5,243.1 475.0,218.3 532.5,169.3 590.0,113.9" fill="none" stroke="#9a9a9a" stroke-width="1.6"/>
+<circle cx="360.0" cy="259.7" r="2.6" fill="#9a9a9a"><title>model alone, top 50: 113.0</title></circle>
+<circle cx="417.5" cy="243.1" r="2.6" fill="#9a9a9a"><title>model alone, top 100: 205.0</title></circle>
+<circle cx="475.0" cy="218.3" r="2.6" fill="#9a9a9a"><title>model alone, top 200: 343.0</title></circle>
+<circle cx="532.5" cy="169.3" r="2.6" fill="#9a9a9a"><title>model alone, top 500: 615.0</title></circle>
+<circle cx="590.0" cy="113.9" r="2.6" fill="#9a9a9a"><title>model alone, top 1000: 923.0</title></circle>
+<polyline points="360.0,279.0 417.5,278.0 475.0,275.9 532.5,269.8 590.0,259.6" fill="none" stroke="#cccccc" stroke-width="1.6" stroke-dasharray="4 3"/>
+<circle cx="360.0" cy="279.0" r="2.6" fill="#cccccc"><title>random, top 50: 5.7</title></circle>
+<circle cx="417.5" cy="278.0" r="2.6" fill="#cccccc"><title>random, top 100: 11.3</title></circle>
+<circle cx="475.0" cy="275.9" r="2.6" fill="#cccccc"><title>random, top 200: 22.7</title></circle>
+<circle cx="532.5" cy="269.8" r="2.6" fill="#cccccc"><title>random, top 500: 56.7</title></circle>
+<circle cx="590.0" cy="259.6" r="2.6" fill="#cccccc"><title>random, top 1000: 113.5</title></circle>
+<text x="660" y="80" font-weight="bold">Fitted 2022–2025, tested 2026-01-01 to 2026-06-30</text>
+<line x1="660" x2="890" y1="280.0" y2="280.0" stroke="#eeeeee"/><text x="654" y="284.0" text-anchor="end" fill="#555555">0</text>
+<line x1="660" x2="890" y1="235.0" y2="235.0" stroke="#eeeeee"/><text x="654" y="239.0" text-anchor="end" fill="#555555">50</text>
+<line x1="660" x2="890" y1="190.0" y2="190.0" stroke="#eeeeee"/><text x="654" y="194.0" text-anchor="end" fill="#555555">100</text>
+<line x1="660" x2="890" y1="145.0" y2="145.0" stroke="#eeeeee"/><text x="654" y="149.0" text-anchor="end" fill="#555555">150</text>
+<line x1="660" x2="890" y1="100.0" y2="100.0" stroke="#eeeeee"/><text x="654" y="104.0" text-anchor="end" fill="#555555">200</text>
+<text x="660.0" y="296" text-anchor="middle" fill="#555555">50</text>
+<text x="717.5" y="296" text-anchor="middle" fill="#555555">100</text>
+<text x="775.0" y="296" text-anchor="middle" fill="#555555">200</text>
+<text x="832.5" y="296" text-anchor="middle" fill="#555555">500</text>
+<text x="890.0" y="296" text-anchor="middle" fill="#555555">1,000</text>
+<text x="775.0" y="312" text-anchor="middle" fill="#555555">top N intersections</text>
+<polyline points="660.0,258.4 717.5,247.6 775.0,227.8 832.5,185.5 890.0,125.2" fill="none" stroke="#1f4e99" stroke-width="2.4"/>
+<circle cx="660.0" cy="258.4" r="2.6" fill="#1f4e99"><title>estimate, top 50: 24.0</title></circle>
+<circle cx="717.5" cy="247.6" r="2.6" fill="#1f4e99"><title>estimate, top 100: 36.0</title></circle>
+<circle cx="775.0" cy="227.8" r="2.6" fill="#1f4e99"><title>estimate, top 200: 58.0</title></circle>
+<circle cx="832.5" cy="185.5" r="2.6" fill="#1f4e99"><title>estimate, top 500: 105.0</title></circle>
+<circle cx="890.0" cy="125.2" r="2.6" fill="#1f4e99"><title>estimate, top 1000: 172.0</title></circle>
+<polyline points="660.0,265.0 717.5,252.6 775.0,236.9 832.5,206.5 890.0,159.9" fill="none" stroke="#d9822b" stroke-width="1.6"/>
+<circle cx="660.0" cy="265.0" r="2.6" fill="#d9822b"><title>raw count, top 50: 16.7</title></circle>
+<circle cx="717.5" cy="252.6" r="2.6" fill="#d9822b"><title>raw count, top 100: 30.4</title></circle>
+<circle cx="775.0" cy="236.9" r="2.6" fill="#d9822b"><title>raw count, top 200: 47.9</title></circle>
+<circle cx="832.5" cy="206.5" r="2.6" fill="#d9822b"><title>raw count, top 500: 81.7</title></circle>
+<circle cx="890.0" cy="159.9" r="2.6" fill="#d9822b"><title>raw count, top 1000: 133.5</title></circle>
+<polyline points="660.0,260.2 717.5,245.8 775.0,231.4 832.5,180.1 890.0,130.6" fill="none" stroke="#9a9a9a" stroke-width="1.6"/>
+<circle cx="660.0" cy="260.2" r="2.6" fill="#9a9a9a"><title>model alone, top 50: 22.0</title></circle>
+<circle cx="717.5" cy="245.8" r="2.6" fill="#9a9a9a"><title>model alone, top 100: 38.0</title></circle>
+<circle cx="775.0" cy="231.4" r="2.6" fill="#9a9a9a"><title>model alone, top 200: 54.0</title></circle>
+<circle cx="832.5" cy="180.1" r="2.6" fill="#9a9a9a"><title>model alone, top 500: 111.0</title></circle>
+<circle cx="890.0" cy="130.6" r="2.6" fill="#9a9a9a"><title>model alone, top 1000: 166.0</title></circle>
+<polyline points="660.0,279.1 717.5,278.3 775.0,276.6 832.5,271.5 890.0,262.9" fill="none" stroke="#cccccc" stroke-width="1.6" stroke-dasharray="4 3"/>
+<circle cx="660.0" cy="279.1" r="2.6" fill="#cccccc"><title>random, top 50: 0.9</title></circle>
+<circle cx="717.5" cy="278.3" r="2.6" fill="#cccccc"><title>random, top 100: 1.9</title></circle>
+<circle cx="775.0" cy="276.6" r="2.6" fill="#cccccc"><title>random, top 200: 3.8</title></circle>
+<circle cx="832.5" cy="271.5" r="2.6" fill="#cccccc"><title>random, top 500: 9.5</title></circle>
+<circle cx="890.0" cy="262.9" r="2.6" fill="#cccccc"><title>random, top 1000: 18.9</title></circle>
+<rect x="20" y="344" width="12" height="4" fill="#1f4e99"/><text x="36" y="350">estimate</text>
+<rect x="130" y="344" width="12" height="4" fill="#d9822b"/><text x="146" y="350">raw count</text>
+<rect x="240" y="344" width="12" height="4" fill="#9a9a9a"/><text x="256" y="350">model alone</text>
+<rect x="350" y="344" width="12" height="4" fill="#cccccc"/><text x="366" y="350">random</text>
+</svg>
